@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ivory: #f7f3ea;
+  --color-parchment: #efeae0;
+  --color-paper: #fcfbf7;
+  --color-stone-rule: #cfc7b6;
+  --color-stone-light: #e2dccf;
+  --color-pine: #18221d;
+  --color-moss: #4c5c53;
+  --color-forest: #163828;
+  --color-spruce: #0f281c;
+  --color-pine-deep: #112b1f;
+  --color-sage: #e3eae3;
+  --color-sage-soft: #e8efe8;
+  --color-sage-rule: #b8c6b9;
+  --color-brass: #836e42;
+}
+
+@layer base {
+  html {
+    background-color: #f7f3ea;
+    color: #18221d;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: #163828;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #163828;
+    outline-offset: 2px;
+  }
+
+  header button:focus-visible,
+  header a:focus-visible,
+  footer button:focus-visible,
+  footer a:focus-visible {
+    outline: 2px solid #d7c49e;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

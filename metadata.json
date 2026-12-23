@@ -1,0 +1,6 @@
+{
+  "name": "Matrix Education",
+  "description": "Independent, India-based IBCP advisory serving families in India and the Gulf & Dubai through one-on-one online meets, Reflective Project supervision, and focused IBCP webinars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
